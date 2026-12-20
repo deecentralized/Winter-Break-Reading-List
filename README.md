@@ -1,19 +1,47 @@
+<div align="center">
+
 # Winter Break Reading List
 
-Craving the nostalgic feeling of getting cozy with a book? A curated winter reading list where anyone can browse recommendations and add their own.
+*Craving the nostalgic feeling of getting cozy with a book? A curated winter reading shelf where anyone can browse picks and add their own recommendations.*
 
-Live site: https://winter-break-reading.vercel.app/
+**[Visit the live site →](https://winter-break-reading.vercel.app/)**
 
-## Project structure
+<br />
 
-- `index.html` — Static frontend (book grid, category filters, synopses, and reader recommendations modal)
-- `api/recommendations.js` — Vercel serverless function for reading, submitting, and deleting reader recommendations (backed by `@vercel/blob`)
-- `api/book-search.js` — Vercel serverless function for book lookup autocomplete
-- `covers/` — Book cover images
-- `sfx/` — UI sound effects
-- `vercel.json` — Vercel routing and cache headers
+<a href="https://winter-break-reading.vercel.app/">
+  <img src="./og-image.jpg" alt="Winter Break Reading List preview" width="100%" />
+</a>
 
-## Environment variables (for Vercel deployment)
+</div>
 
+---
+
+### What's inside
+
+- **Curated winter shelves** with editorial covers, category filters, and tap-to-read synopses
+- **Light & dark mode** with subtle tactile UI sound effects
+- **Community recommendations** — visitors can search for any book (auto-fetching covers and synopses) and add their pick to the shelf
+- **Quick book links** straight to Amazon, Bookshop, and Goodreads
+
+<details>
+<summary><strong>Project structure &amp; deployment</strong></summary>
+
+<br />
+
+```text
+├── index.html               # Frontend (shelves, filters, dark mode, recommendations modal)
+├── api/
+│   ├── recommendations.js   # GET / POST / DELETE reader picks via @vercel/blob
+│   └── book-search.js       # Autocomplete search via Google Books & Open Library
+├── covers/                  # Curated book cover art
+├── sfx/                     # UI sound effects
+├── og-image.jpg             # Social preview & banner
+├── vercel.json              # Vercel routing and cache headers
+└── package.json
+```
+
+**Environment variables on Vercel:**
 - `BLOB_READ_WRITE_TOKEN` — Vercel Blob store token for persisting reader recommendations
 - `ADMIN_DELETE_TOKEN` — Admin token checked on `DELETE /api/recommendations`
+
+</details>
