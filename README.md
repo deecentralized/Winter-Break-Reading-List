@@ -16,6 +16,15 @@
 
 ---
 
+### Walkthrough
+
+<div align="center">
+  <a href="./demo.mp4">
+    <img src="./demo.gif" alt="Winter Break Reading List walkthrough" width="100%" />
+  </a>
+  <p><em><a href="./demo.mp4">Watch / download the full HD walkthrough with sound (demo.mp4)</a></em></p>
+</div>
+
 ### What's inside
 
 - **Curated winter shelves** with editorial covers, category filters, and tap-to-read synopses
@@ -36,6 +45,8 @@
 ├── covers/                  # Curated book cover art
 ├── sfx/                     # UI sound effects
 ├── og-image.jpg             # Social preview & banner
+├── demo.gif                 # README walkthrough preview
+├── demo.mp4                 # Full HD walkthrough with sound
 ├── vercel.json              # Vercel routing and cache headers
 └── package.json
 ```
